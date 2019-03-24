@@ -12,7 +12,7 @@ e fazer a seguinte referência
 
 ***
 
-## Apresentar somente uma página HTML sem contexto [HomePageView]
+## Apresentar somente uma página HTML com contexto [HomePageView]
 para isso é necessário no arquivo `views.py`, adicionar a seguinte lib: `from django.views.generic.base import TemplateView` depois declarar a classe `class HomePageView(TemplateView)` e por fim criar o método `def get_context_data(self, **kwargs):`
 
 
